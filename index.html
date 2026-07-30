@@ -4,11 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GRIDLESS OS</title>
-    <!-- 引入 Tailwind CSS 運行時外掛，保證你的樣式一秒渲染 -->
+    <!-- 全球最強的 Tailwind CSS 實時編譯引擎，保證樣式一秒亮起 -->
     <script src="https://tailwindcss.com"></script>
+    <!-- 引入 React & ReactDOM 在線編譯外掛，強行繞過本地依賴，100% 解鎖白屏 -->
+    <script src="https://unpkg.com" crossorigin></script>
+    <script src="https://unpkg.com" crossorigin></script>
+    <script src="https://unpkg.com"></script>
   </head>
-  <body class="bg-[#121212]">
+  <body class="bg-[#121212] text-white">
+    <!-- 這個 id="root" 就是你的核心掛載點 -->
     <div id="root"></div>
-    <script type="module" src="/app.jsx"></script>
+
+    <!-- 終極路徑修正：用 Babel 實時解析你的單文件 app.jsx 靈魂 -->
+    <script type="text/babel" src="./app.jsx"></script>
   </body>
 </html>
